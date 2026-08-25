@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreya Dhingra | Aspiring AI Engineer & Developer</title>
+    <meta name="description"
+        content="Portfolio of Shreya Dhingra - Aspiring AI Engineer specializing in Computer Science (AI & ML), Web Development, Python, Azure, and Machine Learning.">
+    <meta name="keywords"
+        content="Shreya Dhingra, AI Engineer, Machine Learning, Portfolio, GLA University, Python, Azure, ReactJS">
+    <meta name="author" content="Shreya Dhingra">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Shreya Dhingra | Aspiring AI Engineer">
+    <meta property="og:description"
+        content="Explore projects, skills, certifications, and experience of Shreya Dhingra.">
+    <meta property="og:image" content="assets/shreya.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Background Ambient Particle Canvas -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Reading Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-name">SHREYA DHINGRA</span>
+                <span class="brand-badge">AI & ML</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link"><span class="nav-num">01</span> About</a></li>
+                    <li><a href="#experience" class="nav-link"><span class="nav-num">02</span> Experience</a></li>
+                    <li><a href="#education" class="nav-link"><span class="nav-num">03</span> Education</a></li>
+                    <li><a href="#skills" class="nav-link"><span class="nav-num">04</span> Skills</a></li>
+                    <li><a href="#projects" class="nav-link"><span class="nav-num">05</span> Projects</a></li>
+                    <li><a href="#certifications" class="nav-link"><span class="nav-num">06</span> Certifications</a>
+                    </li>
+                    <li><a href="#contact" class="nav-link"><span class="nav-num">07</span> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://github.com/dhingrashreya156-stack" target="_blank" rel="noopener" class="icon-btn"
+                    aria-label="GitHub Profile">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/shreya-dhingra-engineer/" target="_blank" rel="noopener"
+                    class="icon-btn" aria-label="LinkedIn Profile">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline nav-btn">Let's Connect</a>
+
+                <button class="hamburger-menu" id="hamburger" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <!-- Large Editorial Backdrop Typography -->
+            <div class="hero-backdrop-text">AI ENGINEER</div>
+
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-header-badge reveal-item">
+                        <span class="badge-dot"></span> ASPIRING ARTIFICIAL INTELLIGENCE ENGINEER
+                    </div>
+
+                    <h1 class="hero-title reveal-item">
+                        SHREYA<br>
+                        <span class="hero-title-gradient">DHINGRA</span>
+                    </h1>
+
+                    <p class="hero-script-tagline reveal-item">
+                        "Ideas that transform into intelligent systems."
+                    </p>
+
+                    <p class="hero-description reveal-item">
+                        B.Tech Student in Computer Science & Engineering (AI & ML) at GLA University. Building
+                        intelligent web applications, predictive machine learning models, and cloud-backed solutions.
+                    </p>
+
+                    <div class="hero-highlights reveal-item">
+                        <div class="highlight-chip">
+                            <i class="fa-solid fa-award"></i> MS Azure Certified (AZ-900)
+                        </div>
+                        <div class="highlight-chip">
+                            <i class="fa-solid fa-users"></i> Hackathon Core Member
+                        </div>
+                        <div class="highlight-chip">
+                            <i class="fa-solid fa-code"></i> AI Resume Developer
+                        </div>
+                    </div>
+
+                    <div class="hero-cta-group reveal-item">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-down-long"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </a>
+                        <button class="btn btn-ghost" id="download-cv-btn">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span>Resume PDF</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hero Image Column inspired by Pinterest cutout frame -->
+                <div class="hero-image-col">
+                    <div class="hero-image-wrapper reveal-item">
+                        <div class="hero-image-frame">
+                            <img src="assets/shreya.png" alt="Shreya Dhingra - Aspiring AI Engineer" class="hero-photo">
+                            <div class="image-overlay-glow"></div>
+                        </div>
+
+                        <!-- Rotating Badge Stamp -->
+                        <div class="rotating-badge-stamp">
+                            <svg viewBox="0 0 100 100" width="140" height="140">
+                                <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
+                                    fill="none" />
+                                <text>
+                                    <textPath href="#circlePath">
+                                        SHREYA DHINGRA • AI & ML ENGINEER •
+                                    </textPath>
+                                </text>
+                            </svg>
+                            <div class="stamp-center-icon">
+                                <i class="fa-solid fa-sparkles"></i>
+                            </div>
+                        </div>
+
+                        <!-- Floating Stat Badge 1 -->
+                        <div class="floating-glass-card card-top-right">
+                            <span class="stat-number">957<small>/1000</small></span>
+                            <span class="stat-label">AZ-900 Azure Score</span>
+                        </div>
+
+                        <!-- Floating Stat Badge 2 -->
+                        <div class="floating-glass-card card-bottom-left">
+                            <span class="stat-number">AI & ML</span>
+                            <span class="stat-label">GLA University</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About Section">
+                <span class="scroll-text">EXPLORE</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- About Me / Summary Section -->
+        <section class="section about-section" id="about">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">01</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">ABOUT ME</span>
+                    </div>
+                    <h2 class="section-title">CREATIVE MIND & <span class="text-accent">AI PASSION</span></h2>
+                    <p class="section-subtitle">Blending technical depth with creative problem solving</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card-primary reveal-item">
+                        <div class="about-card-badge">SUMMARY</div>
+                        <h3 class="about-heading">Driven by Innovation & Continuous Learning</h3>
+                        <p class="about-paragraph">
+                            Aspiring AI Engineer with a strong interest in emerging technologies and problem-solving.
+                            Building foundational skills through web development, design, and hands-on projects while
+                            continuously learning and growing.
+                        </p>
+
+                        <div class="about-quote-box">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="quote-text">
+                                "Technology is at its best when it brings people together and solves real-world
+                                challenges intelligently."
+                            </p>
+                            <span class="quote-author">— Shreya Dhingra</span>
+                        </div>
+
+                        <div class="about-contact-minilinks">
+                            <a href="mailto:dhingrashreya156@gmail.com" class="minilink">
+                                <i class="fa-regular fa-envelope"></i> dhingrashreya156@gmail.com
+                            </a>
+                            <a href="tel:+919286175785" class="minilink">
+                                <i class="fa-solid fa-phone"></i> +91 9286175785
+                            </a>
+                            <span class="minilink">
+                                <i class="fa-solid fa-location-dot"></i> Uttar Pradesh, India
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-column">
+                        <div class="stat-box reveal-item">
+                            <div class="stat-header">
+                                <span class="stat-count" data-target="957">0</span>
+                                <span class="stat-denom">/ 1000</span>
+                            </div>
+                            <h4 class="stat-title">Azure AZ-900 Score</h4>
+                            <p class="stat-desc">Microsoft Certified Azure Fundamentals with exceptional performance.
+                            </p>
+                        </div>
+
+                        <div class="stat-box reveal-item">
+                            <div class="stat-header">
+                                <span class="stat-count" data-target="3">0</span>
+                                <span class="stat-plus">+</span>
+                            </div>
+                            <h4 class="stat-title">Hackathon Leadership</h4>
+                            <p class="stat-desc">Core Team member & organizer for VisionX, Ignix, and HackHatch
+                                participant.</p>
+                        </div>
+
+                        <div class="stat-box reveal-item">
+                            <div class="stat-header">
+                                <span class="stat-count" data-target="100">0</span>
+                                <span class="stat-plus">%</span>
+                            </div>
+                            <h4 class="stat-title">Commitment to Growth</h4>
+                            <p class="stat-desc">Hands-on AI/ML modeling, web apps, data science & cloud deployment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Experience / Hackathons Section -->
+        <section class="section experience-section" id="experience">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">02</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">EXPERIENCE & HACKATHONS</span>
+                    </div>
+                    <h2 class="section-title">COMMUNITY & <span class="text-accent">LEADERSHIP</span></h2>
+                    <p class="section-subtitle">Driving technical innovation and organizing competitive tech events</p>
+                </div>
+
+                <div class="timeline-container">
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-card reveal-item">
+                        <div class="timeline-header">
+                            <div class="timeline-role-badge">Core Team Member</div>
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> April, 2026</div>
+                        </div>
+                        <h3 class="timeline-title">VisionX by Hack4tech</h3>
+                        <p class="timeline-subtitle">Core Organizing Team</p>
+                        <p class="timeline-desc">
+                            Committed as a Core Team Member for VisionX by Hack4tech. Led event technical coordination,
+                            participant orientation, and hackathon execution strategies for emerging developers.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="t-tag">Leadership</span>
+                            <span class="t-tag">Event Coordination</span>
+                            <span class="t-tag">Hack4tech</span>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-card reveal-item">
+                        <div class="timeline-header">
+                            <div class="timeline-role-badge">Core Team Member</div>
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> February, 2026</div>
+                        </div>
+                        <h3 class="timeline-title">Ignix by Hack4tech</h3>
+                        <p class="timeline-subtitle">Core Organizing Team</p>
+                        <p class="timeline-desc">
+                            Committed as a Core Team Member for Ignix by Hack4tech. Managed technical tracks, problem
+                            statement alignment, and operational logistics for the innovation challenge.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="t-tag">Core Team</span>
+                            <span class="t-tag">Hackathon Management</span>
+                            <span class="t-tag">Technical Mentorship</span>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-card reveal-item">
+                        <div class="timeline-header">
+                            <div class="timeline-role-badge badge-participant">Participant</div>
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> October, 2025</div>
+                        </div>
+                        <h3 class="timeline-title">HackHatch</h3>
+                        <p class="timeline-subtitle">Competitive Hackathon Participant</p>
+                        <p class="timeline-desc">
+                            Participated in HackHatch, engaging in intensive rapid prototyping, collaborative coding,
+                            and pitching technical solutions under competitive timelines.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="t-tag">Rapid Prototyping</span>
+                            <span class="t-tag">Problem Solving</span>
+                            <span class="t-tag">Collaborative Hackathon</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Education Section -->
+        <section class="section education-section" id="education">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">03</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">ACADEMIC FOUNDATION</span>
+                    </div>
+                    <h2 class="section-title">EDUCATION & <span class="text-accent">BACKGROUND</span></h2>
+                    <p class="section-subtitle">Strong computer science foundation focused on AI & Machine Learning</p>
+                </div>
+
+                <div class="education-grid">
+
+                    <!-- Edu Card 1 -->
+                    <div class="edu-card edu-card-featured reveal-item">
+                        <div class="edu-card-top">
+                            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <span class="edu-badge">CURRENT DEGREE</span>
+                        </div>
+                        <h3 class="edu-degree">Bachelor of Technology</h3>
+                        <p class="edu-field">Computer Science & Engineering (AI & ML)</p>
+                        <div class="edu-institution">
+                            <i class="fa-solid fa-building-columns"></i> GLA University, Mathura
+                        </div>
+                        <p class="edu-details">
+                            Specializing in Artificial Intelligence and Machine Learning algorithms, Data Structures,
+                            Web Development, Object-Oriented Programming in Python & Java, and Cloud Computing.
+                        </p>
+                        <div class="edu-pills">
+                            <span>AI & Machine Learning</span>
+                            <span>Python & Java</span>
+                            <span>Data Science</span>
+                        </div>
+                    </div>
+
+                    <!-- Edu Card 2 -->
+                    <div class="edu-card reveal-item">
+                        <div class="edu-card-top">
+                            <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                            <span class="edu-badge-secondary">12TH CBSE</span>
+                        </div>
+                        <h3 class="edu-degree">Senior Secondary (12th)</h3>
+                        <p class="edu-field">Science Stream (CBSE)</p>
+                        <div class="edu-institution">
+                            <i class="fa-solid fa-location-dot"></i> Sumeet Rahul Goel Memorial School, Agra
+                        </div>
+                        <p class="edu-details">
+                            Completed senior secondary education with strong analytical grounding in Physics, Chemistry,
+                            and Mathematics.
+                        </p>
+                    </div>
+
+                    <!-- Edu Card 3 -->
+                    <div class="edu-card reveal-item">
+                        <div class="edu-card-top">
+                            <div class="edu-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                            <span class="edu-badge-secondary">10TH ICSE</span>
+                        </div>
+                        <h3 class="edu-degree">High School (10th)</h3>
+                        <p class="edu-field">General Academics (ICSE)</p>
+                        <div class="edu-institution">
+                            <i class="fa-solid fa-location-dot"></i> St. Pauls, Agra
+                        </div>
+                        <p class="edu-details">
+                            Completed secondary school education with academic excellence under ICSE council.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Technical Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">04</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">TECHNICAL SKILLS</span>
+                    </div>
+                    <h2 class="section-title">TOOLKIT & <span class="text-accent">TECHNOLOGIES</span></h2>
+                    <p class="section-subtitle">Languages, AI/ML libraries, frameworks, cloud, and dev tools</p>
+                </div>
+
+                <!-- Skill Filter Tabs -->
+                <div class="skill-filters reveal-item">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="languages">Programming Languages</button>
+                    <button class="filter-btn" data-filter="libraries">Libraries & Frameworks</button>
+                    <button class="filter-btn" data-filter="cloud">Cloud & Tools</button>
+                </div>
+
+                <div class="skills-grid" id="skills-grid">
+
+                    <!-- Languages -->
+                    <div class="skill-card reveal-item" data-category="languages">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <h4 class="skill-name">Python</h4>
+                        <span class="skill-category">Programming Language</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 90%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="languages">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <h4 class="skill-name">Java</h4>
+                        <span class="skill-category">Programming Language</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 82%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="languages">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h4 class="skill-name">MySQL</h4>
+                        <span class="skill-category">Database & Querying</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="languages">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <h4 class="skill-name">JavaScript</h4>
+                        <span class="skill-category">Programming Language</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Libraries & Frameworks -->
+                    <div class="skill-card reveal-item" data-category="libraries">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-table"></i>
+                        </div>
+                        <h4 class="skill-name">Pandas</h4>
+                        <span class="skill-category">Data Analytics Library</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 88%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="libraries">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-square-root-variable"></i>
+                        </div>
+                        <h4 class="skill-name">NumPy</h4>
+                        <span class="skill-category">Numerical Computing</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="libraries">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h4 class="skill-name">Matplotlib</h4>
+                        <span class="skill-category">Data Visualization</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 82%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="libraries">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h4 class="skill-name">Scikit-Learn</h4>
+                        <span class="skill-category">Machine Learning</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 84%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="libraries">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <h4 class="skill-name">ReactJS</h4>
+                        <span class="skill-category">Frontend Framework</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 80%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Cloud & Tools -->
+                    <div class="skill-card reveal-item" data-category="cloud">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-brands fa-microsoft"></i>
+                        </div>
+                        <h4 class="skill-name">MS Azure</h4>
+                        <span class="skill-category">Cloud Computing (AZ-900)</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 88%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="cloud">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-brands fa-git-alt"></i>
+                        </div>
+                        <h4 class="skill-name">Git & GitHub</h4>
+                        <span class="skill-category">Version Control</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 88%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="cloud">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h4 class="skill-name">VS Code</h4>
+                        <span class="skill-category">Development Environment</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 92%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="cloud">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h4 class="skill-name">Antigravity</h4>
+                        <span class="skill-category">Agentic AI Tooling</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal-item" data-category="cloud">
+                        <div class="skill-icon-wrapper">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </div>
+                        <h4 class="skill-name">Netlify</h4>
+                        <span class="skill-category">Deployment Platform</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Featured Projects Section -->
+        <section class="section projects-section" id="projects">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">05</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">FEATURED WORK</span>
+                    </div>
+                    <h2 class="section-title">PROJECT <span class="text-accent">SHOWCASE</span></h2>
+                    <p class="section-subtitle">Hands-on applications built with AI, ML, and modern web tech</p>
+                </div>
+
+                <div class="project-featured-wrapper reveal-item">
+                    <div class="project-editorial-card">
+
+                        <div class="project-media-column">
+                            <div class="project-badge-top">01 // FEATURED AI PROJECT</div>
+                            <div class="project-preview-mockup">
+                                <div class="mockup-window-bar">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="mockup-title">AI Resume Generator — Dashboard</span>
+                                </div>
+                                <div class="mockup-screen-content">
+                                    <div class="screen-header-sample">
+                                        <div class="sh-logo"><i class="fa-solid fa-robot"></i> ResumAI Core</div>
+                                        <div class="sh-pill">ATS Score: 98%</div>
+                                    </div>
+                                    <div class="screen-body-sample">
+                                        <div class="sb-card">
+                                            <div class="sb-line w-75"></div>
+                                            <div class="sb-line w-50"></div>
+                                            <div class="sb-tags">
+                                                <span>AI Parsing</span>
+                                                <span>ATS Optimization</span>
+                                                <span>PDF Export</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info-column">
+                            <span class="project-number-bg">01</span>
+                            <div class="project-category">ARTIFICIAL INTELLIGENCE & WEB TOOL</div>
+                            <h3 class="project-title">AI Resume Generator</h3>
+
+                            <p class="project-description">
+                                Built an AI-powered tool to generate professional, ATS-friendly resumes automatically.
+                                Designed to parse user inputs, format sections dynamically, optimize keywords for
+                                applicant tracking systems, and generate ready-to-use professional PDF formats.
+                            </p>
+
+                            <div class="project-key-features">
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i> Automatic ATS Keyword Optimization
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i> Dynamic Layout Formatting
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i> Modern User Interface & Instant PDF Export
+                                </div>
+                            </div>
+
+                            <div class="project-tech-stack">
+                                <span>Python</span>
+                                <span>AI / NLP</span>
+                                <span>ReactJS</span>
+                                <span>JavaScript</span>
+                                <span>Netlify</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/dhingrashreya156-stack" target="_blank" rel="noopener"
+                                    class="btn btn-primary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>View Code Repository</span>
+                                </a>
+                                <button class="btn btn-secondary project-detail-btn" id="open-project-modal">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <span>Detailed Architecture</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Certifications Section -->
+        <section class="section certifications-section" id="certifications">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">06</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">CERTIFICATIONS</span>
+                    </div>
+                    <h2 class="section-title">VERIFIED <span class="text-accent">CREDENTIALS</span></h2>
+                    <p class="section-subtitle">Industry certified standards & cloud foundation competencies</p>
+                </div>
+
+                <div class="certifications-grid">
+
+                    <div class="cert-card cert-featured reveal-item">
+                        <div class="cert-watermark">MICROSOFT</div>
+                        <div class="cert-header">
+                            <div class="cert-logo-wrapper">
+                                <i class="fa-brands fa-microsoft"></i>
+                            </div>
+                            <div class="cert-score-badge">
+                                <span class="score-val">957</span>
+                                <span class="score-max">/ 1000</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-body">
+                            <span class="cert-issuer">MICROSOFT CERTIFIED</span>
+                            <h3 class="cert-name">Azure Fundamentals (AZ-900)</h3>
+                            <p class="cert-desc">
+                                Verified expertise in cloud concepts, Azure architecture, Azure services, management
+                                tools, security, and cloud governance frameworks.
+                            </p>
+                        </div>
+
+                        <div class="cert-footer">
+                            <div class="cert-detail-item">
+                                <i class="fa-solid fa-award"></i> High Distinction Score (957/1000)
+                            </div>
+                            <div class="cert-detail-item">
+                                <i class="fa-solid fa-cloud"></i> Microsoft Azure Infrastructure
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Divider Line -->
+        <div class="section-divider">
+            <span class="divider-line"></span>
+            <span class="divider-star">✦</span>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="section-container">
+                <div class="section-header reveal-item">
+                    <div class="section-tag">
+                        <span class="tag-number">07</span>
+                        <span class="tag-line"></span>
+                        <span class="tag-text">GET IN TOUCH</span>
+                    </div>
+                    <h2 class="section-title">LET'S CREATE SOMETHING <span class="text-accent">UNFORGETTABLE</span></h2>
+                    <p class="section-subtitle">Open for AI opportunities, collaborations, and engineering projects</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info-card reveal-item">
+                        <h3 class="contact-card-title">Contact Information</h3>
+                        <p class="contact-card-text">
+                            Whether you have an opportunity, a question about my projects, or just want to connect, feel
+                            free to reach out directly.
+                        </p>
+
+                        <div class="contact-links-list">
+                            <a href="mailto:dhingrashreya156@gmail.com" class="contact-item">
+                                <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+                                <div class="contact-details">
+                                    <span class="contact-label">EMAIL ME</span>
+                                    <span class="contact-value">dhingrashreya156@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:+919286175785" class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-details">
+                                    <span class="contact-label">CALL / WHATSAPP</span>
+                                    <span class="contact-value">+91 9286175785</span>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/shreya-dhingra-engineer/" target="_blank" rel="noopener"
+                                class="contact-item">
+                                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div class="contact-details">
+                                    <span class="contact-label">LINKEDIN</span>
+                                    <span class="contact-value">shreya-dhingra-engineer</span>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/dhingrashreya156-stack" target="_blank" rel="noopener"
+                                class="contact-item">
+                                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                                <div class="contact-details">
+                                    <span class="contact-label">GITHUB STACK</span>
+                                    <span class="contact-value">dhingrashreya156-stack</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card reveal-item">
+                        <form id="contact-form" class="contact-form" action="#" method="POST" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">YOUR NAME</label>
+                                <input type="text" id="name" name="name" class="form-input"
+                                    placeholder="e.g. Alex Morgan" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">YOUR EMAIL</label>
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="e.g. alex@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">SUBJECT</label>
+                                <input type="text" id="subject" name="subject" class="form-input"
+                                    placeholder="e.g. AI Engineering Collaboration / Project Query" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">MESSAGE</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" rows="4"
+                                    placeholder="Share your message or project ideas..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submit-form-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">SHREYA DHINGRA</span>
+                    <span class="footer-role">Aspiring AI & ML Engineer</span>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="https://github.com/dhingrashreya156-stack" target="_blank" rel="noopener"
+                        aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/shreya-dhingra-engineer/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:dhingrashreya156@gmail.com" aria-label="Email"><i
+                            class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Shreya Dhingra. All rights reserved. Designed with pure
+                    HTML, CSS & Vanilla JS.</p>
+
+                <button class="back-to-top" id="back-to-top-btn" aria-label="Back to Top">
+                    <span>TOP</span>
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Architecture Modal -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="close-modal-btn" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-tag">ARCHITECTURE & HIGHLIGHTS</span>
+                <h3 class="modal-title">AI Resume Generator Tool</h3>
+            </div>
+            <div class="modal-body">
+                <p>The <strong>AI Resume Generator</strong> is built to solve applicant tracking system (ATS) rejections
+                    by transforming raw user details into structured, high-performing resume documents.</p>
+
+                <h4>Key Technical Modules:</h4>
+                <ul>
+                    <li><strong>AI & NLP Text Parser:</strong> Extracts and categorizes key achievements, skills, and
+                        work history.</li>
+                    <li><strong>ATS Optimization Engine:</strong> Analyzes job description keywords and calculates match
+                        percentage scores.</li>
+                    <li><strong>Dynamic ReactJS UI:</strong> Live real-time preview of resume layouts with customization
+                        options.</li>
+                    <li><strong>Cloud PDF Renderer:</strong> Fast serverless export generating vector-perfect PDFs.</li>
+                </ul>
+
+                <h4>Source & Links:</h4>
+                <p>Explore the GitHub repository or contact Shreya for project demo details.</p>
+            </div>
+            <div class="modal-footer">
+                <a href="https://github.com/dhingrashreya156-stack" target="_blank" rel="noopener"
+                    class="btn btn-primary">
+                    <i class="fa-brands fa-github"></i> GitHub Code
+                </a>
+                <button class="btn btn-secondary" id="modal-close-action">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
